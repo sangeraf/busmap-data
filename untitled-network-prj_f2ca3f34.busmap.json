@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "id": "prj_f2ca3f34",
+    "name": "Untitled network",
+    "createdAt": "2026-09-12T16:19:22.752Z",
+    "updatedAt": "2026-09-12T16:19:22.752Z",
+    "center": [
+      47.4979,
+      19.0402
+    ],
+    "zoom": 13,
+    "nodes": {},
+    "lines": {},
+    "lineTypes": {}
+  }
+}
